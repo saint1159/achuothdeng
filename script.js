@@ -32,3 +32,25 @@ if ('IntersectionObserver' in window && sections.length) {
   }, { rootMargin: '-20% 0px -65% 0px' });
   sections.forEach((section) => observer.observe(section));
 }
+const photoInput = document.querySelector('#profile-photo-upload');
+const photoPreview = document.querySelector('#profile-photo-preview');
+const photoPlaceholder = document.querySelector('#profile-photo-placeholder');
+const photoStatus = document.querySelector('#photo-status');
+let currentPhotoUrl = null;
+if (photoInput && photoPreview && photoPlaceholder) {
+  photoInput.addEventListener('change', () => {
+    const file = photoInput.files && photoInput.files[0];
+    if (!file) return;
+    if (!file.type.startsWith('image/')) {
+      if (photoStatus) photoStatus.textContent = 'Please choose an image file.';
+      photoInput.value = '';
+      return;
+    }
+    if (currentPhotoUrl) URL.revokeObjectURL(currentPhotoUrl);
+    currentPhotoUrl = URL.createObjectURL(file);
+    photoPreview.src = currentPhotoUrl;
+    photoPreview.hidden = false;
+    photoPlaceholder.hidden = true;
+    if (photoStatus) photoStatus.textContent = `Previewing ${file.name}. This photo is not uploaded.`;
+  });
+}
