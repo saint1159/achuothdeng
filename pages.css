@@ -1,0 +1,36 @@
+/* Separate linked portfolio pages and clean navigation states */
+.page-tabs{position:relative;top:auto;width:min(1200px,calc(100% - 96px));margin:0 auto;padding:15px 0;background:transparent;border-bottom:1px solid var(--line);box-shadow:none;overflow-x:auto;scrollbar-width:none}
+.page-tabs::-webkit-scrollbar{display:none}
+.page-tabs a{border:1px solid transparent;border-radius:4px;padding:10px 14px;color:#58635a;background:transparent}
+.page-tabs a:after{display:none}
+.page-tabs a:hover,.page-tabs a:focus-visible{border-color:#81956e;background:#edf2e8;color:var(--ink)}
+.page-tabs a[aria-current="page"]{border-color:transparent;background:transparent;color:var(--ink)}
+.page-tabs a[aria-current="page"]:hover,.page-tabs a[aria-current="page"]:focus-visible{border-color:#81956e;background:#edf2e8}
+.site-nav a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decoration-color:#9bbf64;text-underline-offset:6px}
+.inner-page{min-height:520px;padding-top:68px;padding-bottom:100px}
+.back-link{display:inline-block;margin-bottom:48px;color:#68736b;font-size:13px;font-weight:600;transition:color .2s,transform .2s}
+.back-link:hover{color:var(--ink);transform:translateX(-3px)}
+.inner-page>.eyebrow{margin-bottom:20px}
+.inner-page>h1{margin:0;font:600 clamp(56px,8vw,92px)/1 var(--display);letter-spacing:-.075em}
+.inner-page>h1 span{color:#94a08f}
+.page-lead{max-width:620px;margin:22px 0 58px;color:#59645c;font-size:18px;line-height:1.75}
+.empty-state{display:grid;grid-template-columns:58px 1fr;gap:22px;align-items:start;max-width:840px;padding:28px;border:1px solid var(--line);background:#fafbf8}
+.empty-state .placeholder-mark{width:48px;height:48px}
+.empty-state h2{margin:1px 0 10px;font:700 22px var(--display);letter-spacing:-.035em}
+.empty-state p{margin:0 0 14px;color:#626e65;font-size:15px;line-height:1.75}
+.inline-link{color:#526e37}
+.home-links{display:grid;grid-template-columns:repeat(5,1fr);margin:10px auto 110px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.home-links>a{min-height:125px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;align-items:center;padding:20px 17px;border-right:1px solid var(--line);transition:background .22s ease,transform .22s ease}
+.home-links>a:first-child{border-left:1px solid var(--line)}
+.home-links>a:hover{background:#edf2e8;transform:translateY(-3px)}
+.home-links>a>span:first-child{grid-column:1/-1;color:#859184;font:10px var(--mono)}
+.home-links strong{font:700 14px var(--display)}
+.home-link-arrow{color:#708c4c;font-size:18px}
+.page-resume-facts{max-width:850px;margin-top:20px;border-top:1px solid var(--line)}
+.page-resume-facts article{display:grid;grid-template-columns:140px 1fr;align-items:start;gap:15px;padding:22px 0;border-bottom:1px solid var(--line)}
+.page-resume-facts .fact-label{margin-top:5px}
+.page-resume-facts h2{margin:0 0 5px;font:700 19px var(--display)}
+.page-resume-facts p{margin:0;color:#626e65;font-size:15px;line-height:1.7}
+@media(max-width:900px){.page-tabs{width:calc(100% - 56px)}.home-links{grid-template-columns:repeat(3,1fr)}.home-links>a:nth-child(4){border-left:1px solid var(--line)}.inner-page{padding-top:55px}}
+@media(max-width:640px){.page-tabs{width:calc(100% - 40px);gap:2px}.page-tabs a{padding:9px 11px;font-size:11px}.inner-page{min-height:430px;padding-top:40px;padding-bottom:68px}.back-link{margin-bottom:35px}.inner-page>h1{font-size:clamp(48px,14vw,68px)}.page-lead{margin:17px 0 38px;font-size:16px}.empty-state{grid-template-columns:42px 1fr;gap:14px;padding:19px 15px}.empty-state .placeholder-mark{width:38px;height:38px}.empty-state h2{font-size:18px}.empty-state p{font-size:14px}.home-links{grid-template-columns:1fr;margin-bottom:75px}.home-links>a{min-height:75px;grid-template-columns:35px 1fr auto;grid-template-rows:1fr;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line)}.home-links>a:first-child{border-left:1px solid var(--line)}.home-links>a:nth-child(4){border-left:0}.home-links>a>span:first-child{grid-column:auto}.home-links strong{font-size:14px}.page-resume-facts article{grid-template-columns:95px 1fr;gap:10px}.page-resume-facts h2{font-size:16px}.page-resume-facts p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.back-link,.home-links>a{transition:none}}
