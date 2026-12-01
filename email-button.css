@@ -1,6 +1,2 @@
-/* Make the footer email link match the circular social icon buttons */
-.site-footer>.footer-note{width:42px;height:42px;display:grid;place-items:center;justify-self:center;overflow:hidden;padding:0;border:1px solid #d5ddd1;border-radius:50%;background:#fbfcf8;color:#354239;font-size:0;line-height:1;text-decoration:none;transition:transform .22s ease,background .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease}
-.site-footer>.footer-note::before{content:"✉";font-family:Arial,sans-serif;font-size:19px;font-weight:600}
-.site-footer>.footer-note:hover{transform:translateY(-3px);background:#17221b;border-color:#17221b;color:var(--green);box-shadow:0 7px 18px #17221b20}
-.site-footer>.footer-note:focus-visible{outline:2px solid #5f8731;outline-offset:4px}
-@media(max-width:900px){.site-footer>.footer-note{justify-self:start}}
+/* Make footer email the same circular social-button as the other contact icons */
+.site-footer>.footer-note{display:none!important}
