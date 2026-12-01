@@ -20,14 +20,11 @@ const tabs = [...document.querySelectorAll('.page-tabs a')];
 if ('IntersectionObserver' in window && sections.length) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        tabs.forEach((tab) => {
-          const active = tab.getAttribute('href') === `#${entry.target.id}`;
-          if (active) tab.setAttribute('aria-current', 'location');
-          else tab.removeAttribute('aria-current');
-          tab.classList.toggle('active', active);
-        });
-      }
+      if (entry.isIntersecting) tabs.forEach((tab) => {
+        const active = tab.getAttribute('href') === `#${entry.target.id}`;
+        tab.classList.toggle('active', active);
+        if (active) tab.setAttribute('aria-current', 'location'); else tab.removeAttribute('aria-current');
+      });
     });
   }, { rootMargin: '-20% 0px -65% 0px' });
   sections.forEach((section) => observer.observe(section));
@@ -51,6 +48,6 @@ if (photoInput && photoPreview && photoPlaceholder) {
     photoPreview.src = currentPhotoUrl;
     photoPreview.hidden = false;
     photoPlaceholder.hidden = true;
-    if (photoStatus) photoStatus.textContent = `Previewing ${file.name}. This photo is not uploaded.`;
+    if (photoStatus) photoStatus.textContent = `Previewing ${file.name} locally.`;
   });
 }
