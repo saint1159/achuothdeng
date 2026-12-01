@@ -1,0 +1,20 @@
+/* Modern navigation motion and social icon-only buttons */
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+.page-tabs{position:sticky;top:0;z-index:20;background:rgba(245,246,241,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,225,216,.85);transition:box-shadow .25s ease}
+.page-tabs a{position:relative;transition:color .2s ease,background .2s ease,border-color .2s ease}
+.page-tabs a:after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:2px;background:#88ad4f;transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.page-tabs a:hover:after,.page-tabs a.active:after{transform:scaleX(1)}
+.page-tabs a.active{color:var(--ink);background:transparent;border-color:transparent}
+.social-links{display:flex;align-items:center;justify-content:center;gap:10px}
+.social-button{width:42px;height:42px;display:grid;place-items:center;padding:0;border:1px solid #d5ddd1;border-radius:50%;background:#fbfcf8;color:#354239;transition:transform .22s ease,background .22s ease,color .22s ease,border-color .22s ease,box-shadow .22s ease}
+.social-button svg{display:block;width:19px;height:19px;fill:currentColor}
+.social-button:hover{transform:translateY(-3px);background:#17221b;border-color:#17221b;color:var(--green);box-shadow:0 7px 18px #17221b20}
+.social-button:focus-visible{outline:2px solid #5f8731;outline-offset:4px}
+.profile-hero-art{height:500px;min-height:500px;background:#dfead7;overflow:hidden}
+.profile-hero-art>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.profile-hero-art .art-grid,.profile-hero-art .art-orbit,.profile-hero-art .art-disc,.profile-hero-art .art-spark,.profile-hero-art .art-caption,.profile-hero-art .art-note{display:none}
+.profile-photo-frame img{object-fit:cover;object-position:center 22%}
+.site-footer{grid-template-columns:1fr auto auto auto;gap:18px}
+@media(max-width:900px){.profile-hero-art{height:440px;min-height:440px}.site-footer{grid-template-columns:1fr auto;justify-items:start}.social-links{grid-column:1/-1;grid-row:2;justify-content:flex-start}.back-top,.copyright{grid-row:3}}
+@media(max-width:640px){.page-tabs{top:0}.profile-hero-art{height:auto;min-height:0;aspect-ratio:4/5}.profile-hero-art>img{object-position:center 20%}.site-footer{grid-template-columns:1fr 1fr}.social-links{grid-column:1/-1;grid-row:auto}.social-button{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-tabs a,.social-button{transition:none}}
