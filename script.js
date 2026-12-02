@@ -51,3 +51,5 @@ if (photoInput && photoPreview && photoPlaceholder) {
     if (photoStatus) photoStatus.textContent = `Previewing ${file.name} locally.`;
   });
 }
+const whatsappButton = document.querySelector('.social-button[aria-label^="WhatsApp"]');
+if (whatsappButton) whatsappButton.href = 'https://wa.link/4rg7ef';
