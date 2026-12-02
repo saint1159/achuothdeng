@@ -53,3 +53,5 @@ if (photoInput && photoPreview && photoPlaceholder) {
 }
 const whatsappButton = document.querySelector('.social-button[aria-label^="WhatsApp"]');
 if (whatsappButton) whatsappButton.href = 'https://wa.link/4rg7ef';
+const facebookButton = document.querySelector('.social-button[aria-label^="Facebook"]');
+if (facebookButton) facebookButton.href = 'https://www.facebook.com/alfikdeng.abit/';
