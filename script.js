@@ -15,6 +15,27 @@ if (menuButton && navigation) {
 }
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
+document.querySelectorAll('.nav-cta').forEach((link) => {
+  link.textContent = "Let's talk";
+  link.removeAttribute('aria-label');
+});
+const socialLinks = {
+  email: 'mailto:iamdeng1159@gmail.com',
+  facebook: 'https://www.facebook.com/alfikdeng.abit/',
+  x: 'https://x.com/iamdeng_',
+  instagram: 'https://www.instagram.com/saint.sins/',
+  whatsapp: 'https://wa.link/4rg7ef',
+  linkedin: 'https://www.linkedin.com/in/achuoth-deng-jacob-4963753a9'
+};
+document.querySelectorAll('.social-button').forEach((link) => {
+  const label = link.getAttribute('aria-label') || '';
+  if (label.startsWith('Email') || link.getAttribute('href')?.startsWith('mailto:')) link.href = socialLinks.email;
+  if (label.startsWith('Facebook')) { link.href = socialLinks.facebook; link.setAttribute('aria-label', 'Facebook — Alfik Deng Abit'); link.title = 'Facebook'; }
+  if (label.startsWith('X')) { link.href = socialLinks.x; link.setAttribute('aria-label', 'X / Twitter — iamdeng_'); link.title = 'X / Twitter'; }
+  if (label.startsWith('Instagram')) { link.href = socialLinks.instagram; link.setAttribute('aria-label', 'Instagram — saint.sins'); link.title = 'Instagram'; }
+  if (label.startsWith('WhatsApp')) { link.href = socialLinks.whatsapp; link.setAttribute('aria-label', 'WhatsApp'); link.title = 'WhatsApp'; }
+  if (label.startsWith('LinkedIn')) { link.href = socialLinks.linkedin; link.setAttribute('aria-label', 'LinkedIn — Achuoth Deng Jacob'); link.title = 'LinkedIn'; }
+});
 const sections = [...document.querySelectorAll('.portfolio-section[id], .resume[id]')];
 const tabs = [...document.querySelectorAll('.page-tabs a')];
 if ('IntersectionObserver' in window && sections.length) {
