@@ -49,7 +49,7 @@
 .resume-block>p:not(.resume-label){color:#626e65;line-height:1.7}
 .resume-label,.resume .resume-label{margin:0;color:#79847c;font:500 9px var(--mono);letter-spacing:.11em}
 .page-resume-facts{margin-top:32px}
-.poster-frame,.interest-video{width:min(1400px,calc(100vw - 40px));margin-left:50%;transform:translateX(-50%)}
+.poster-frame,.interest-video{width:min(760px,calc(100vw - 40px));margin-left:50%;transform:translateX(-50%)}
 .poster-frame{margin-top:0}
 .poster-frame img{display:block;width:100%;height:auto;border-radius:12px}
 .poster-frame figcaption{margin-top:12px;color:#626e65;font-size:13px}
