@@ -51,8 +51,6 @@
 .page-resume-facts{margin-top:32px}
 .interest-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1000px;margin:0 auto}
 .interest-card{min-width:0;margin:0;padding:20px;border:1px solid var(--line);border-radius:14px;background:#fafbf8;box-shadow:0 18px 45px rgba(23,34,27,.055)}
-.interest-card figcaption{display:flex;align-items:center;gap:12px;margin:0 0 14px;color:#59645c;font:500 10px var(--mono);letter-spacing:.08em}
-.interest-card figcaption span:first-child{color:#718c4c}
 .poster-frame img,.interest-video video{display:block;width:100%;height:auto;border-radius:10px}
 .interest-video video{background:#101713}
 @media(max-width:640px){.interest-gallery{grid-template-columns:1fr;max-width:480px;gap:16px}.interest-card{padding:16px}}
